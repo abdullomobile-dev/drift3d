@@ -1,0 +1,7 @@
+# Bozii kuhnai 2D
+DriftGame.cpp
+DriftGame.exe
+
+# Faylhoi muvaqqatī
+*.o
+*.obj.tmp
